@@ -1,0 +1,5 @@
+A perceptron is the simplest type of artificial neuron and the basic building block of neural networks. It takes multiple inputs, applies weights to each input, sums them up, adds a bias term, and then passes this through an activation function to produce an output.
+    Think of it like a simple decision maker: it looks at various pieces of information (inputs), considers how important each piece is (weights), and then decides whether to "fire" or activate based on whether the total exceeds a certain threshold.
+    A single perceptron can only learn to separate data that's linearly separable - imagine drawing a straight line to separate two groups of points on a graph. But when you combine many perceptrons into layers and stack multiple layers together, you get the powerful deep neural networks that can learn incredibly complex patterns and relationships in data.
+    The perceptron was actually invented in the 1950s, but it took decades of additional research and the factors I mentioned above to unlock the full potential of these basic building blocks in deep learning systems.
+    

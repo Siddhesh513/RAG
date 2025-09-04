@@ -1,0 +1,9 @@
+ProductID,ProductName,Category,Price
+101,Laptop,Electronics,1200
+102,Smartphone,Electronics,800
+103,Tablet,Electronics,400
+104,Monitor,Accessories,200
+105,Keyboard,Accessories,50
+106,Mouse,Accessories,30
+107,Printer,Electronics,150
+108,Speaker,Accessories,100
